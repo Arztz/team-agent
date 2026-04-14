@@ -1,0 +1,41 @@
+{
+  "relationships": [
+    {
+      "relationship_id": "7827a18b-cf96-4804-a1fb-2ba5693015bf",
+      "source_id": "agent_cli",
+      "target_id": "session_2026-04-14-001",
+      "relationship_type": "affected",
+      "properties": {
+        "event_id": "f6c68ea9-f85f-4be5-885d-18b45466c66f"
+      }
+    },
+    {
+      "relationship_id": "9cae752c-25a1-431b-93ad-78b74eb19882",
+      "source_id": "agent_cli",
+      "target_id": "file_src/main.py",
+      "relationship_type": "created",
+      "properties": {
+        "session_id": "2026-04-14-001",
+        "event_id": "f6c68ea9-f85f-4be5-885d-18b45466c66f"
+      }
+    },
+    {
+      "relationship_id": "1e1db17f-7869-434e-b6b0-acf8a708db9d",
+      "source_id": "agent_cli",
+      "target_id": "session_2026-04-14-002",
+      "relationship_type": "affected",
+      "properties": {
+        "event_id": "a8831e08-8920-4a7e-aad3-0cbf3398bca6"
+      }
+    },
+    {
+      "relationship_id": "56825782-7146-4091-8a7b-926862997d97",
+      "source_id": "agent_cli",
+      "target_id": "decision_a8831e08-8920-4a7e-aad3-0cbf3398bca6",
+      "relationship_type": "created",
+      "properties": {
+        "session_id": "2026-04-14-002"
+      }
+    }
+  ]
+}

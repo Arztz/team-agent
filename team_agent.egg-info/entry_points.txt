@@ -1,0 +1,2 @@
+[console_scripts]
+team-agent = team_agent.__main__:main

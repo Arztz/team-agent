@@ -1,0 +1,2 @@
+{"event_id": "f6c68ea9-f85f-4be5-885d-18b45466c66f", "session_id": "2026-04-14-001", "agent_id": "cli", "timestamp": "2026-04-14T17:53:53.989490", "event_type": "file_created", "payload": {"file_path": "src/main.py", "description": "Created main application file"}}
+{"event_id": "a8831e08-8920-4a7e-aad3-0cbf3398bca6", "session_id": "2026-04-14-002", "agent_id": "cli", "timestamp": "2026-04-14T17:54:10.176275", "event_type": "decision_made", "payload": {"decision": "Use FastAPI for API implementation", "rationale": "Fast performance and async support"}}

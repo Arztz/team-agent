@@ -1,0 +1,12 @@
+version: '1.0'
+project:
+  name: team-agent
+  memory_path: .team-agent/memory
+rag:
+  knowledge_backend: in-memory
+  graph_backend: networkx
+  embedding_model: text-embedding-3-small
+compaction:
+  idle_timeout_minutes: 30
+  event_batch_size: 50
+  max_sessions_to_keep: 30

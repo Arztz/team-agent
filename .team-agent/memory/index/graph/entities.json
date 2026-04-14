@@ -1,0 +1,46 @@
+{
+  "entities": [
+    {
+      "entity_id": "session_2026-04-14-001",
+      "entity_type": "session",
+      "name": "2026-04-14-001",
+      "properties": {
+        "created_at": "2026-04-14T17:53:53.990488"
+      }
+    },
+    {
+      "entity_id": "agent_cli",
+      "entity_type": "agent",
+      "name": "cli",
+      "properties": {
+        "first_seen": "2026-04-14T17:53:53.990627"
+      }
+    },
+    {
+      "entity_id": "file_src/main.py",
+      "entity_type": "file",
+      "name": "src/main.py",
+      "properties": {
+        "event_type": "file_created",
+        "event_id": "f6c68ea9-f85f-4be5-885d-18b45466c66f"
+      }
+    },
+    {
+      "entity_id": "session_2026-04-14-002",
+      "entity_type": "session",
+      "name": "2026-04-14-002",
+      "properties": {
+        "created_at": "2026-04-14T17:54:10.177208"
+      }
+    },
+    {
+      "entity_id": "decision_a8831e08-8920-4a7e-aad3-0cbf3398bca6",
+      "entity_type": "decision",
+      "name": "Use FastAPI for API implementation",
+      "properties": {
+        "full_text": "Use FastAPI for API implementation",
+        "event_id": "a8831e08-8920-4a7e-aad3-0cbf3398bca6"
+      }
+    }
+  ]
+}

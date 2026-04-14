@@ -1,0 +1,44 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "team-agent"
+version = "1.0.0"
+description = "Team Agent Memory System - Persistent context for multi-agent systems"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [
+    {name = "Your Name", email = "you@example.com"}
+]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+]
+dependencies = [
+    "pyyaml>=6.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0",
+    "pytest-cov>=4.0",
+    "ruff>=0.1.0",
+]
+
+[project.scripts]
+team-agent = "team_agent.__main__:main"
+
+[tool.setuptools]
+packages = ["team_agent", "team_agent.rag", "team_agent.skill"]
+
+[tool.setuptools.package-data]
+team_agent = ["py.typed"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
